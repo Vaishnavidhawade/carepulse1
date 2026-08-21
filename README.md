@@ -1,68 +1,12 @@
-\# 🏥 CarePulse - Hospital Management System
+🏥 CarePulse – Hospital Management System
 
 
 
-CarePulse is a full-stack Hospital Management System developed using Angular, Spring Boot, and MySQL.
+CarePulse is a full-stack Hospital Management System developed using \*\*Angular, Spring Boot, Java, and MySQL\*\*.
 
 
 
-The application provides a simple and user-friendly system for managing patients, doctors, and appointments.
-
-
-
-\---
-
-
-
-\## 🚀 Technologies Used
-
-
-
-\### Frontend
-
-\- Angular
-
-\- TypeScript
-
-\- HTML
-
-\- CSS
-
-
-
-\### Backend
-
-\- Java
-
-\- Spring Boot
-
-\- REST APIs
-
-\- Spring Data JPA
-
-\- Hibernate
-
-
-
-\### Database
-
-\- MySQL
-
-
-
-\### Tools
-
-\- Visual Studio Code
-
-\- IntelliJ IDEA / Eclipse
-
-\- MySQL
-
-\- Postman
-
-\- Git
-
-\- GitHub
+The application provides a simple and user-friendly platform for managing \*\*patients, doctors, and appointments\*\*.
 
 
 
@@ -70,71 +14,131 @@ The application provides a simple and user-friendly system for managing patients
 
 
 
-\# 📌 Features
+&#x20;🚀 Technologies Used
 
 
 
-\## 👤 Patient Management
+&#x20;Frontend
 
 
 
-\- View patients
+\* Angular
 
-\- Manage patient information
+\* TypeScript
 
-\- Patient ID
+\* HTML
 
-\- Patient name
-
-\- Gender
-
-\- Phone number
-
-\- Email
+\* CSS
 
 
 
-\## 👨‍⚕️ Doctor Management
+&#x20;Backend
 
 
 
-\- View doctors
+\* Java
 
-\- Manage doctor information
+\* Spring Boot
 
-\- Doctor ID
+\* REST APIs
 
-\- Doctor name
+\* Spring Data JPA
 
-\- Specialization
-
-\- Phone number
-
-\- Email
+\* Hibernate
 
 
 
-\## 📅 Appointment Management
+&#x20;Database
 
 
 
-\- View appointments
-
-\- Appointment ID
-
-\- Appointment date
-
-\- Appointment time
-
-\- Patient details
-
-\- Doctor details
-
-\- Appointment status
+\* MySQL
 
 
 
-\## 🏠 Dashboard
+Tools
+
+
+
+\* Visual Studio Code
+
+\* IntelliJ IDEA / Eclipse
+
+\* MySQL Workbench
+
+\* Postman
+
+\* Git
+
+\* GitHub
+
+
+
+\---
+
+
+
+&#x20;📌 Features
+
+
+
+👤 Patient Management
+
+
+
+\* View patient records
+
+\* Patient ID
+
+\* Patient name
+
+\* Gender
+
+\* Phone number
+
+\* Email
+
+
+
+&#x20;👨‍⚕️ Doctor Management
+
+
+
+\* View doctor records
+
+\* Doctor ID
+
+\* Doctor name
+
+\* Specialization
+
+\* Phone number
+
+\* Email
+
+
+
+&#x20;📅 Appointment Management
+
+
+
+\* View appointment records
+
+\* Appointment ID
+
+\* Appointment date
+
+\* Appointment time
+
+\* Patient details
+
+\* Doctor details
+
+\* Appointment status
+
+
+
+🏠 Dashboard
 
 
 
@@ -142,11 +146,11 @@ The home page displays:
 
 
 
-\- Total Patients
+\* Total Patients
 
-\- Total Doctors
+\* Total Doctors
 
-\- Total Appointments
+\* Total Appointments
 
 
 
@@ -154,11 +158,7 @@ The home page displays:
 
 
 
-\# 🔗 Backend REST APIs
-
-
-
-The backend is developed using Java and Spring Boot.
+🔗 Backend REST APIs
 
 
 
@@ -166,67 +166,55 @@ Backend server:
 
 
 
-http://localhost:8090
+`http://localhost:8090`
 
 
 
-\## Patient API
+&#x20;Patient API
 
 
 
-GET:
+\*\*GET\*\*
 
 
 
-http://localhost:8090/api/patients
+`http://localhost:8090/api/patients`
 
 
 
-Purpose:
+Retrieves all patient records.
 
 
 
-Retrieve all patient records.
+&#x20;Doctor API
 
 
 
-\## Doctor API
+\*\*GET\*\*
 
 
 
-GET:
+`http://localhost:8090/api/doctors`
 
 
 
-http://localhost:8090/api/doctors
+Retrieves all doctor records.
 
 
 
-Purpose:
+&#x20;Appointment API
 
 
 
-Retrieve all doctor records.
+\*\*GET\*\*
 
 
 
-\## Appointment API
+`http://localhost:8090/api/appointments`
 
 
 
-GET:
-
-
-
-http://localhost:8090/api/appointments
-
-
-
-Purpose:
-
-
-
-Retrieve all appointment records.
+Retrieves all appointment records.
 
 
 
@@ -234,7 +222,7 @@ Retrieve all appointment records.
 
 
 
-\# 🗄️ MySQL Database
+🗄️ MySQL Database
 
 
 
@@ -242,21 +230,23 @@ MySQL is used as the database for the CarePulse application.
 
 
 
-Database name:
+\*\*Database Name:\*\*
 
 
 
-carepulse1
+`carepulse1`
 
 
 
-\## Create Database
+&#x20;Create Database
 
 
 
 ```sql
 
 CREATE DATABASE carepulse1;
+
+
 
 USE carepulse1;
 
@@ -276,189 +266,165 @@ SELECT \* FROM doctor;
 
 SELECT \* FROM appointment;
 
-\## Database Tables
+```
 
 
 
-\# Patient Table
+\---
 
 
 
-\- id
+📊 Database Tables
 
-\- name
 
-\- gender
 
-\- phone
+&#x20;Patient Table
 
-\- email
 
 
+| Column | Description          |
 
-\# Doctor Table
+| ------ | -------------------- |
 
+| id     | Patient ID           |
 
+| name   | Patient name         |
 
-\- id
+| gender | Patient gender       |
 
-\- name
+| phone  | Patient phone number |
 
-\- specialization
+| email  | Patient email        |
 
-\- phone
 
-\- email
 
+Doctor Table
 
 
-\# Appointment Table
 
+| Column         | Description           |
 
+| -------------- | --------------------- |
 
-\- id
+| id             | Doctor ID             |
 
-\- appointmentDate
+| name           | Doctor name           |
 
-\- appointmentTime
+| specialization | Doctor specialization |
 
-\- patient
+| phone          | Doctor phone number   |
 
-\- doctor
+| email          | Doctor email          |
 
-\- status
 
-\# 🔗 Backend REST APIs
 
+&#x20;Appointment Table
 
 
-Backend Server:
 
+| Column          | Description         |
 
+| --------------- | ------------------- |
 
-http://localhost:8090
+| id              | Appointment ID      |
 
+| appointmentDate | Appointment date    |
 
+| appointmentTime | Appointment time    |
 
-\## Patient API
+| patient         | Patient information |
 
+| doctor          | Doctor information  |
 
+| status          | Appointment status  |
 
-GET http://localhost:8090/api/patients
 
 
+\---
 
-\## Doctor API
 
 
+&#x20;▶️ How to Run
 
-GET http://localhost:8090/api/doctors
 
 
+&#x20;1. Start MySQL
 
-\## Appointment API
 
 
+Open MySQL Workbench and make sure the MySQL server is running.
 
-GET http://localhost:8090/api/appointments
 
-\# ▶️ How to Run
 
+&#x20;2. Start the Backend
 
 
-\## Backend
 
+Open the backend project in IntelliJ IDEA or Eclipse and run the Spring Boot application.
 
 
-Run the Spring Boot application.
 
+Backend server:
 
 
-Backend:
 
+`http://localhost:8090`
 
 
-http://localhost:8090
 
+3\. Start the Frontend
 
 
-\## Frontend
 
+Open CMD and navigate to the frontend folder:
 
 
-Open CMD:
 
-
+```cmd
 
 cd frontend
 
+```
 
+
+
+Install dependencies:
+
+
+
+```cmd
 
 npm install
 
+```
 
+
+
+Start Angular:
+
+
+
+```cmd
 
 ng serve
 
-
-
-Open:
-
-
-
-http://localhost:4200
-
-\# 🗄️ Database Setup
+```
 
 
 
-\## MySQL
+Open the application:
 
 
 
-1\. Open MySQL Workbench.
+`http://localhost:4200`
 
 
 
-2\. Create the database:
+\---
 
 
 
-CREATE DATABASE carepulse1;
-
-
-
-3\. Select the database:
-
-
-
-USE carepulse1;
-
-
-
-4\. Import or execute the SQL file provided in the project.
-
-
-
-5\. Check the tables:
-
-
-
-SHOW TABLES;
-
-
-
-Main tables:
-
-\- patient
-
-\- doctor
-
-\- appointment
-
-
-
-\## Backend Database Configuration
+&#x20;🗄️ Database Configuration
 
 
 
@@ -466,15 +432,47 @@ Open:
 
 
 
-backend/src/main/resources/application.properties
+`backend/src/main/resources/application.properties`
 
 
 
-\# 📁 Project Structure
+Configure your local MySQL connection:
 
 
 
-CarePulse/
+```properties
+
+spring.datasource.url=jdbc:mysql://localhost:3306/carepulse1
+
+spring.datasource.username=root
+
+spring.datasource.password=YOUR\_MYSQL\_PASSWORD
+
+
+
+spring.jpa.hibernate.ddl-auto=update
+
+spring.jpa.show-sql=true
+
+```
+
+
+
+> \*\*Security:\*\* Do not upload your real MySQL password to GitHub. Replace it with `YOUR\_MYSQL\_PASSWORD` before committing the file.
+
+
+
+\---
+
+
+
+📁 Project Structure
+
+
+
+```text
+
+carepulse1/
 
 │
 
@@ -482,29 +480,13 @@ CarePulse/
 
 │   ├── src/
 
-│   │   ├── main/
+│   │   └── main/
 
-│   │   │   ├── java/
+│   │       ├── java/
 
-│   │   │   │   └── com/carepulse/
+│   │       └── resources/
 
-│   │   │   │       ├── controller/
-
-│   │   │   │       ├── service/
-
-│   │   │   │       ├── repository/
-
-│   │   │   │       └── entity/
-
-│   │   │   │
-
-│   │   │   └── resources/
-
-│   │   │       └── application.properties
-
-│   │   │
-
-│   │   └── test/
+│   │           └── application.properties
 
 │   │
 
@@ -534,109 +516,107 @@ CarePulse/
 
 │
 
-├── database/
-
-│   └── carepulse1.sql
-
-│
+├── .gitignore
 
 └── README.md
 
+```
 
 
 
+\---
 
-\# 🛠️ Project Flow
 
 
+🔄 Project Flow
+
+
+
+```text
 
 Angular Frontend
 
-&#x20;       ↓
+&#x20;      ↓
 
-REST API
+HTTP Request
 
-&#x20;       ↓
+&#x20;      ↓
 
-Spring Boot Backend
+Spring Boot REST API
 
-&#x20;       ↓
+&#x20;      ↓
 
 Spring Data JPA / Hibernate
 
-&#x20;       ↓
+&#x20;      ↓
 
 MySQL Database
 
+&#x20;      ↓
+
+Response
+
+&#x20;      ↓
+
+Angular Frontend
+
+```
 
 
 
-
-\# 🔄 Application Flow
-
-
-
-1\. User opens the CarePulse Angular application.
-
-2\. Angular displays the dashboard.
-
-3\. Angular sends HTTP requests to the Spring Boot REST APIs.
-
-4\. Spring Boot processes the requests.
-
-5\. Spring Data JPA communicates with MySQL.
-
-6\. MySQL returns the requested data.
-
-7\. Spring Boot sends the data back to Angular.
-
-8\. Angular displays patients, doctors, and appointments.
+\---
 
 
 
-
-
-\# 📋 API Testing
-
-
-
-The REST APIs can be tested using Postman.
+\#🧪 API Testing
 
 
 
-\### Patient API
+REST APIs can be tested using \*\*Postman\*\*.
 
 
 
-GET:
-
-http://localhost:8090/api/patients
+&#x20;Patient
 
 
 
-\### Doctor API
+```text
+
+GET http://localhost:8090/api/patients
+
+```
 
 
 
-GET:
-
-http://localhost:8090/api/doctors
+&#x20;Doctor
 
 
 
-\### Appointment API
+```text
+
+GET http://localhost:8090/api/doctors
+
+```
 
 
 
-GET:
-
-http://localhost:8090/api/appointments
+\### Appointment
 
 
 
+```text
+
+GET http://localhost:8090/api/appointments
+
+```
 
 
-\# 🧪 Testing the Application
+
+\---
+
+
+
+&#x20;✅ Application Testing
 
 
 
@@ -644,11 +624,11 @@ http://localhost:8090/api/appointments
 
 2\. Start the Spring Boot backend.
 
-3\. Confirm the backend is running on port 8090.
+3\. Confirm that the backend is running on port `8090`.
 
 4\. Start the Angular frontend.
 
-5\. Open the application in the browser.
+5\. Open `http://localhost:4200`.
 
 6\. Open the Patient page and verify patient records.
 
@@ -660,69 +640,57 @@ http://localhost:8090/api/appointments
 
 
 
-
-
-\# 🔐 Configuration
-
-
-
-Update the MySQL username and password in:
+\---
 
 
 
-backend/src/main/resources/application.properties
+&#x20;📈 Future Enhancements
 
 
 
-Example:
+\* User authentication and login
+
+\* Add/Edit/Delete patient records
+
+\* Add/Edit/Delete doctor records
+
+\* Create new appointments
+
+\* Appointment cancellation
+
+\* Search and filter functionality
+
+\* Role-based access
+
+\* Improved dashboard
+
+\* Cloud deployment
 
 
 
-spring.datasource.url=jdbc:mysql://localhost:3306/carepulse1
-
-spring.datasource.username=root
-
-spring.datasource.password=YOUR\_MYSQL\_PASSWORD
+\---
 
 
 
-
-
-\# 📌 Future Enhancements
-
-
-
-\- User authentication and login
-
-\- Add/Edit/Delete patient records
-
-\- Add/Edit/Delete doctor records
-
-\- Create new appointments
-
-\- Appointment cancellation
-
-\- Search and filter
-
-\- Role-based access
-
-\- Improved dashboard
-
-\- Deployment to cloud
+👩‍💻 Author
 
 
 
-
-
-\# 👩‍💻 Author
-
-
-
-Vaishnavi Dhawade
+Vaishnavi Dhawade\*\*
 
 
 
-CarePulse - Hospital Management System
+&#x20;Project
 
 
+
+CarePulse – Hospital Management System\*\*
+
+
+
+&#x20;GitHub
+
+
+
+https://github.com/Vaishnavidhawade/carepulse1
 
