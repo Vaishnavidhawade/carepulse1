@@ -1,0 +1,76 @@
+<h2>Patient Management</h2>
+
+<!-- Add Patient -->
+<div class="patient-form">
+
+  <input
+    type="text"
+    placeholder="Name"
+    [(ngModel)]="patient.name">
+
+  <input
+    type="email"
+    placeholder="Email"
+    [(ngModel)]="patient.email">
+
+  <input
+    type="text"
+    placeholder="Phone"
+    [(ngModel)]="patient.phone">
+
+  <input
+    type="text"
+    placeholder="Gender"
+    [(ngModel)]="patient.gender">
+
+  <button (click)="addPatient()">
+    Add Patient
+  </button>
+
+</div>
+
+<br>
+
+<!-- Patient Table -->
+<table border="1" *ngIf="patients.length > 0">
+
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Phone</th>
+      <th>Gender</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+
+  <tbody>
+
+    <tr *ngFor="let p of patients">
+
+      <td>{{ p.id }}</td>
+      <td>{{ p.name }}</td>
+      <td>{{ p.email }}</td>
+      <td>{{ p.phone }}</td>
+      <td>{{ p.gender }}</td>
+
+      <td>
+        <button (click)="editPatient(p)">
+          Edit
+        </button>
+
+        <button (click)="deletePatient(p.id)">
+          Delete
+        </button>
+      </td>
+
+    </tr>
+
+  </tbody>
+
+</table>
+
+<p *ngIf="patients.length === 0">
+  No patients found.
+</p>
